@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "7CEC155A-B5BF-4212-AD88-2B096262ED89"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "AD0B5756-05EA-40E8-B80D-805FBD78358B"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MahjongStudio/New Group 2/Gcizye.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "188"
+            endingLineNumber = "188"
+            landmarkName = "procure(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "AD0B5756-05EA-40E8-B80D-805FBD78358B - 121f452560b3c4ec"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Result&lt;Swift.Array&lt;MahjongStudio.Grellithwack&gt;, Swift.Error&gt;) -&gt; () in MahjongStudio.WrackfenLade.procure((Swift.Result&lt;MahjongStudio.Grellithwack, Swift.Error&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "MahjongStudio.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/hades/Desktop/Code/26/07/0707-%E5%8D%B0%E5%B0%BC/2/MahjongStudio/MahjongStudio/MahjongStudio/New%20Group%202/Gcizye.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "189"
+                  endingLineNumber = "189">
+               </Location>
+               <Location
+                  uuid = "AD0B5756-05EA-40E8-B80D-805FBD78358B - 121f452560b3c4ec"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Result&lt;Swift.Array&lt;MahjongStudio.Grellithwack&gt;, Swift.Error&gt;) -&gt; () in MahjongStudio.WrackfenLade.procure((Swift.Result&lt;MahjongStudio.Grellithwack, Swift.Error&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "MahjongStudio.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/hades/Desktop/Code/26/07/0707-%E5%8D%B0%E5%B0%BC/2/MahjongStudio/MahjongStudio/MahjongStudio/New%20Group%202/Gcizye.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "189"
+                  endingLineNumber = "189">
+               </Location>
+               <Location
+                  uuid = "AD0B5756-05EA-40E8-B80D-805FBD78358B - 8d9ca5ddaf7204bc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Result&lt;Swift.Array&lt;MahjongStudio.Grellithwack&gt;, Swift.Error&gt;) -&gt; () in MahjongStudio.WrackfenLade.procure((Swift.Result&lt;MahjongStudio.Grellithwack, Swift.Error&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "MahjongStudio.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/hades/Desktop/Code/26/07/0707-%E5%8D%B0%E5%B0%BC/2/MahjongStudio/MahjongStudio/New%20Group%202/Gcizye.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "189"
+                  endingLineNumber = "189">
+               </Location>
+               <Location
+                  uuid = "AD0B5756-05EA-40E8-B80D-805FBD78358B - 8d9ca5ddaf7204bc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Result&lt;Swift.Array&lt;MahjongStudio.Grellithwack&gt;, Swift.Error&gt;) -&gt; () in MahjongStudio.WrackfenLade.procure((Swift.Result&lt;MahjongStudio.Grellithwack, Swift.Error&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "MahjongStudio.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/hades/Desktop/Code/26/07/0707-%E5%8D%B0%E5%B0%BC/2/MahjongStudio/MahjongStudio/New%20Group%202/Gcizye.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "189"
+                  endingLineNumber = "189">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

@@ -1,0 +1,30 @@
+PODS:
+  - Adjust (5.6.2):
+    - Adjust/Adjust (= 5.6.2)
+  - Adjust/Adjust (5.6.2):
+    - AdjustSignature (= 3.67.0)
+  - AdjustSignature (3.67.0)
+  - Alamofire (5.11.2)
+  - SnapKit (5.7.1)
+
+DEPENDENCIES:
+  - Adjust
+  - Alamofire
+  - SnapKit
+
+SPEC REPOS:
+  trunk:
+    - Adjust
+    - AdjustSignature
+    - Alamofire
+    - SnapKit
+
+SPEC CHECKSUMS:
+  Adjust: 62ea53a252534df416676e7ac2f1558d60e6e39e
+  AdjustSignature: 9498705a4ac67b719e31828be4d74fbb8656950c
+  Alamofire: 400275dd1c6d87d95a041861d2a59da4b520a203
+  SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
+
+PODFILE CHECKSUM: 5811c84604dd989e9a32d08ce12958ade300654b
+
+COCOAPODS: 1.16.2
